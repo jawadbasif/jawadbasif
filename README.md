@@ -33,12 +33,13 @@ A multi-tenant point-of-sale SaaS for restaurants and cafés, with the digital p
 - Data isolation between businesses using PostgreSQL **Row Level Security**
 - **Stack:** Next.js 14 · JavaScript · PostgreSQL
 
-#### 🚗 Mawqif (موقف): Smart Parking App
-An app that helps drivers find and access parking with less friction.
-- **UX focus:** Usability and a clear, simple user flow for a problem drivers face every day
+#### 🚗 RAKNA (ركنة): Smart Parking App
+An independent version I made on my own, separate from my graduation project. It helps drivers find, book and pay for parking.
+- **UX focus:** Seasonal themes for Ramadan, Eid, Hajj and National Day, and a layout that mirrors between Arabic and English
+- **Try it:** [Open the prototype](https://radiant-cheesecake-8c3338.netlify.app/)
 
-#### 🎬 CraveLab: Branding & Content
-A creative project covering brand identity and marketing video production, combining business and design thinking with the technical side.
+#### 🎬 CraveLab: Branding & Content (in progress)
+A personal project, still in progress. It covers visual identity and marketing video content.
 
 ---
 
