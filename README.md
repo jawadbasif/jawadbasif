@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Jawad Basif 👋</h1>
 <p align="center">
-  <b>Software Engineering Student · Human-Computer Interaction (HCI) · UI/UX</b><br/>
+  <b>Human-Computer Interaction (HCI) Student · UX Design & Research</b><br/>
   Umm Al-Qura University · Jeddah, Saudi Arabia 🇸🇦
 </p>
 
@@ -8,13 +8,14 @@
 
 ### 🧑‍💻 About Me
 
-I'm a Software Engineering student at **Umm Al-Qura University**, specializing in **Human-Computer Interaction (HCI)**.
+I'm a final-year **Human-Computer Interaction (HCI)** student in the Software Engineering department at **Umm Al-Qura University**.
 I bring engineering and user experience together to build practical digital products that solve real problems for people and businesses, especially in **hospitality, retail, and smart services**.
 
 - 🎨 Designing interfaces that are **fast, clear, and hard to misuse**
 - 🔬 Interested in usability, user flows, and user-centered design
 - 💼 Strong interest in business, branding, and building products people actually use
-- 🎯 Currently building my portfolio and **open to Co-op / internship opportunities**
+- 🌐 Portfolio: [jawadbasif.netlify.app](https://jawadbasif.netlify.app/)
+- 🎯 **Available for work**
 
 ---
 
